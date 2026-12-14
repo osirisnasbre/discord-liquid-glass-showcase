@@ -14,6 +14,12 @@ The design problem shows up in a busy conversation. Someone replies to an earlie
 </tr>
 </table>
 
+<p align="center">
+  <img src="assets/previews/theme-panel.png" width="520" alt="Equibop theme settings with frosted controls, a search field and two theme cards">
+</p>
+
+*The settings panel in Equibop. The action buttons, search field and theme cards sit on the same blurred background.*
+
 <details>
 <summary><strong>Contents</strong></summary>
 
