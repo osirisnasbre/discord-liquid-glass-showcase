@@ -6,7 +6,7 @@ A monochrome theme for Discord in Equibop on Linux. I started with Translucence 
 
 ## Following a conversation
 
-In a busy channel, several replies can arrive between a message and the person answering it. A curved translucent line connects the reply to its source. Hovering makes the line brighter, while mentions retain their own color so a direct reference remains easy to spot.
+In a busy channel, several messages can appear between the original post and a reply. A curved translucent line connects the reply to its source. Hovering makes the line brighter, while mentions retain their own color so a direct reference remains easy to spot.
 
 I carried that treatment into the smaller views that appear during a conversation.
 
