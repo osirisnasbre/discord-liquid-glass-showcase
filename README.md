@@ -51,6 +51,12 @@ Forums posed a related problem. A selected thread needs to remain identifiable w
 
 ## What happens when a panel moves
 
+| Voice call controls | Profile actions |
+| --- | --- |
+| ![Two versions of the microphone, screen sharing and disconnect buttons](assets/previews/call-controls.png) | ![Two versions of the app, message and menu buttons](assets/previews/profile-actions.png) |
+
+These close-ups compare two passes on the same controls. Look at the outline around the microphone and the amount of background visible through the profile buttons.
+
 The chat attached to a call can sit beside the main content or appear in a floating panel. Thread conversations can also occupy different parts of the window. I treated the docked view as part of the larger frosted surface and gave floating views the visual treatment used by popovers. The difference makes the edge of a movable panel easier to locate.
 
 The same idea carries through the process of sharing a file. When I drag a file over the client, a translucent drop area appears with monochrome icons. Once the message arrives, its attachment uses the same family of surfaces as audio cards, voice invitations and text previews. The preview can have a footer with its own controls, so the styling has to cover both the content and its lower edge.
