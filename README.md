@@ -23,6 +23,7 @@ The design problem shows up in a busy conversation. Someone replies to an earlie
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Implementation](#implementation)
 1. [Following a reply through a busy channel](#following-a-reply-through-a-busy-channel)
 1. [What happens when a panel moves](#what-happens-when-a-panel-moves)
 1. [The window and its edges](#the-window-and-its-edges)
@@ -31,6 +32,14 @@ The design problem shows up in a busy conversation. Someone replies to an earlie
 1. [Compatibility and maintenance](#compatibility-and-maintenance)
 
 </details>
+
+## Implementation
+
+| Technology | Role |
+| --- | --- |
+| CSS | The main stylesheet defines the glass surfaces and typography. A separate QuickCSS rule isolates the animated cursor companion to limit repainting. |
+| Equibop and JSON | Client settings and plugin overrides control which optional effects run alongside the theme. |
+| Chromium launch flags | The Linux configuration selects the graphics backend and requests reduced motion at startup. |
 
 ## Following a reply through a busy channel
 
