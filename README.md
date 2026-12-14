@@ -2,22 +2,16 @@
 
 # Liquid Glass for Discord
 
-**Technology** · Equibop, Linux, CSS, WebP, Chromium Perfetto
+A monochrome theme for Discord in Equibop on Linux. I started with Translucence and reworked the conversation view, media surfaces and window layout around a smoked-glass palette.
 
-## Overview
+## Following a conversation
 
-This adaptation of the Translucence theme uses smoked glass across Discord in Equibop. A curved line connects each reply to its source message and brightens on hover. Mentions keep their color so they stand out in a busy conversation.
+A curved line connects each reply to its source message. Hovering makes the connection brighter, while mentions keep their own color. File previews, audio cards and voice invitations use the same frosted surface.
 
-File previews, voice invitations and audio cards share the same frosted background. Even margins frame the chat window and disappear when a video or stream enters full screen.
+The window has an even margin around the chat. In full-screen video and streams, that margin disappears so the picture can use the entire display.
 
-## Design challenge
+## Where the blur happens
 
-Chat surfaces change constantly as messages arrive and the pointer moves between controls. Applying live blur to the entire window adds work to each update. The theme uses a wallpaper blurred in advance and simpler shading for frequently triggered hover effects. Performance profiling with Chromium Perfetto helped check the rendering cost alongside active plugins.
+The background uses a WebP wallpaper blurred in advance. Frequently changing elements use simpler shading for hover feedback. I used Chromium Perfetto and the V8 CPU Profiler to inspect rendering and plugin activity on the tested Linux setup.
 
-## Why there is no download
-
-The tested setup combines a customized theme with Equibop graphics settings and adjustments to individual plugins. Those settings depend on the local graphics driver and plugin selection, so this showcase omits the configuration bundle.
-
----
-
-**Project showcase** · This repository contains only the project description. The source and release files are private.
+**Tools** · Equibop, CSS, WebP and Chromium profiling tools
